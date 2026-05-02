@@ -1,0 +1,15 @@
+# Entorno virtual
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs del sistema
+*.log
+logs/

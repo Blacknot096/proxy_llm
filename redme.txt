@@ -1,0 +1,18 @@
+
+## Características principales
+- **Paradigma DOP:** Implementación de Programación Orientada a Datos con estructuras inmutables.
+- **Inferencia Local:** Conectado vía API a LM Studio.
+- **Observabilidad:** Registro detallado de latencia y estatus de cada petición.
+- **Validación Estricta:** Doble validación de entrada (Pydantic) y salida (RegEx).
+
+## Requisitos
+- Python 3.10+
+- LM Studio con el modelo Gemma cargado.
+
+## Instalación y Uso
+1. Instalar dependencias: `pip install -r requirements.txt`
+2. Iniciar el servidor: `uvicorn main:app --reload`
+3. Probar en: `http://127.0.0.1:8000/docs`
+
+---
+**Desarrollado por:** Elder Steven Alvarado Castillo :)
